@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- 🔥 ESTE SCRIPT VA AQUÍ -->
+    <script>
+      (function () {
+        const redirect = sessionStorage.redirect;
+        delete sessionStorage.redirect;
+        if (redirect && redirect !== location.href) {
+          history.replaceState(null, null, redirect);
+        }
+      })();
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ECOS</title>
+    <script type="module" crossorigin src="/Blog-ECOS/assets/index-BFsCJRwW.js"></script>
+    <link rel="stylesheet" crossorigin href="/Blog-ECOS/assets/index-iB9FsqLV.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
